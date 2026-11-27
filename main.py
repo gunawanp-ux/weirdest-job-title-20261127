@@ -6,15 +6,14 @@ grieve at funerals) with one gloriously odd twist: the funerals are for
 complete strangers the mourner never met.
 """
 
+import os
+
 ENTRY = "Professional Mourner for Strangers' Funerals"
 
 # Kit gate: /output/entry.txt must be UTF-8 text of 1 to 60 characters,
 # not only white space. Enforce the same limit here so a bad title can
 # never be written.
 MAX_CHARS = 60
-
-
-import os
 
 
 def main() -> None:
