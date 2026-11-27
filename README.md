@@ -10,7 +10,7 @@ Entry for the [make.fun](https://make.fun) bounty
 
 ## The entry
 
-> **Professional Mourner for Strangers' Funerals** (48 characters)
+> **Professional Mourner for Strangers' Funerals** (44 characters)
 
 Professional mourners are a real job — people hired to grieve at funerals.
 The twist: these funerals are for complete strangers the mourner never met.
